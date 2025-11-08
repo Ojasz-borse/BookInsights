@@ -1,6 +1,6 @@
 import Order from "../model/order.model.js";
 import Book from "../model/book.model.js";
-import User from "../model/User.model.js";
+import User from "../model/user.model.js";
 
 export const placeOrder = async (req, res) => {
   try {
@@ -105,4 +105,5 @@ export const getOrderHistory = async (req, res) => {
       message: "Server error"
     });
   }
+
 };
